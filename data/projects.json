@@ -1,0 +1,35 @@
+[
+  {
+    "id": "p1",
+    "image": "https://ih1.redbubble.net/image.2735668991.0108/mp,504x498,matte,f8f8f8,t-pad,600x600,f8f8f8.jpg",
+    "title": "Proyecto Uno",
+    "description": "Evaluacion FullStack.",
+    "tech": [
+      "React",
+      "Bootstrap"
+    ],
+    "link": "https://github.com/alan-flores1/Fullstack"
+  },
+  {
+    "id": "p2",
+    "image": "https://i.pinimg.com/736x/0b/50/4d/0b504d9c23b7190b6e69c1f022899505.jpg",
+    "title": "Proyecto Dos",
+    "description": "Evaluacion FullStack 2.",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JS"
+    ],
+    "link": "https://github.com/tuusuario/proyecto-dos"
+  },
+  {
+    "id": "p3",
+    "image": "https://images.voicy.network/Content/Clips/Images/4ae1172e-2b0a-4231-a0a1-91ac10a766b9-small.jpeg",
+    "title": "Proyecto Tres",
+    "description": "Alguna evaluacion.",
+    "tech": [
+      "Python"
+    ],
+    "link": "https://github.com/Rodrigossss/Prueba"
+  }
+]
